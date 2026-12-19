@@ -1,0 +1,3 @@
+Browser smoke passed: 11 actual UI captures; no page errors.
+Used Playwright and Chromium, fresh local SQLite, local OCR/rules mode.
+Observed clean upload, approval/export link, duplicate blockers, blurry scan blocker, arithmetic mismatch, reject with audit, queue.

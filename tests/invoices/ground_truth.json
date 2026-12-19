@@ -1,0 +1,152 @@
+{
+  "01-clean.pdf": {
+    "vendor": "Northbank Office Supplies",
+    "invoice_number": "NB-1042",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-30",
+    "currency": "GBP",
+    "subtotal": "100.00",
+    "tax": "20.00",
+    "total": "120.00",
+    "line_items": [
+      {
+        "description": "Office paper",
+        "quantity": "2",
+        "unit_price": "50.00",
+        "amount": "100.00"
+      }
+    ]
+  },
+  "02-blurry.png": {
+    "vendor": "Elm Street Stationery",
+    "invoice_number": "ES-881",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-30",
+    "currency": "GBP",
+    "subtotal": "100.00",
+    "tax": "20.00",
+    "total": "120.00",
+    "line_items": [
+      {
+        "description": "Office paper",
+        "quantity": "2",
+        "unit_price": "50.00",
+        "amount": "100.00"
+      }
+    ]
+  },
+  "03-rotated.png": {
+    "vendor": "River Lane Services",
+    "invoice_number": "RL-510",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-30",
+    "currency": "GBP",
+    "subtotal": "100.00",
+    "tax": "20.00",
+    "total": "120.00",
+    "line_items": [
+      {
+        "description": "Office paper",
+        "quantity": "2",
+        "unit_price": "50.00",
+        "amount": "100.00"
+      }
+    ]
+  },
+  "04-missing-number.pdf": {
+    "vendor": "Hillside Traders",
+    "invoice_number": null,
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-30",
+    "currency": "GBP",
+    "subtotal": "100.00",
+    "tax": "20.00",
+    "total": "120.00",
+    "line_items": [
+      {
+        "description": "Office paper",
+        "quantity": "2",
+        "unit_price": "50.00",
+        "amount": "100.00"
+      }
+    ]
+  },
+  "05-wrong-total.pdf": {
+    "vendor": "Fern Road Supplies",
+    "invoice_number": "FR-901",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-30",
+    "currency": "GBP",
+    "subtotal": "100.00",
+    "tax": "20.00",
+    "total": "125.00",
+    "line_items": [
+      {
+        "description": "Office paper",
+        "quantity": "2",
+        "unit_price": "50.00",
+        "amount": "100.00"
+      }
+    ]
+  },
+  "06-exact-copy.pdf": {
+    "vendor": "Northbank Office Supplies",
+    "invoice_number": "NB-1042",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-30",
+    "currency": "GBP",
+    "subtotal": "100.00",
+    "tax": "20.00",
+    "total": "120.00",
+    "line_items": [
+      {
+        "description": "Office paper",
+        "quantity": "2",
+        "unit_price": "50.00",
+        "amount": "100.00"
+      }
+    ]
+  },
+  "07-reformatted.pdf": {
+    "vendor": "Northbank Office Supplies",
+    "invoice_number": "NB-1042",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-30",
+    "currency": "GBP",
+    "subtotal": "100.00",
+    "tax": "20.00",
+    "total": "120.00",
+    "line_items": [
+      {
+        "description": "Office paper",
+        "quantity": "2",
+        "unit_price": "50.00",
+        "amount": "100.00"
+      }
+    ]
+  },
+  "08-multipage.pdf": {
+    "vendor": "Maple Works",
+    "invoice_number": "MW-220",
+    "invoice_date": "2026-12-01",
+    "due_date": "2026-12-30",
+    "currency": "GBP",
+    "subtotal": "130.00",
+    "tax": "26.00",
+    "total": "156.00",
+    "line_items": [
+      {
+        "description": "Cable",
+        "quantity": "3",
+        "unit_price": "40.00",
+        "amount": "120.00"
+      },
+      {
+        "description": "Delivery",
+        "quantity": "1",
+        "unit_price": "10.00",
+        "amount": "10.00"
+      }
+    ]
+  }
+}

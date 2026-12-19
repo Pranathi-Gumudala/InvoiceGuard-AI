@@ -1,0 +1,301 @@
+[
+  {
+    "name": "01-clean.pdf",
+    "engine": "Local OCR / rules (not Gemini)",
+    "differences": {},
+    "blockers": [],
+    "warnings": [],
+    "approval": 200,
+    "actual": {
+      "vendor": "Northbank Office Supplies",
+      "invoice_number": "NB-1042",
+      "invoice_date": "2026-12-01",
+      "due_date": "2026-12-30",
+      "currency": "GBP",
+      "subtotal": "100.00",
+      "tax": "20.00",
+      "total": "120.00",
+      "line_items": [
+        {
+          "description": "Office paper",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "02-blurry.png",
+    "engine": "Local OCR / rules (not Gemini)",
+    "differences": {
+      "subtotal": {
+        "expected": "100.00",
+        "actual": null
+      },
+      "tax": {
+        "expected": "20.00",
+        "actual": "20.0\u00a2"
+      },
+      "total": {
+        "expected": "120.00",
+        "actual": null
+      },
+      "line_items": {
+        "expected": [
+          {
+            "description": "Office paper",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ],
+        "actual": []
+      }
+    },
+    "blockers": [
+      "Required value missing.",
+      "Missing or invalid decimal amount.",
+      "Missing or invalid decimal amount.",
+      "Missing or invalid decimal amount.",
+      "No line items. Add them from the original."
+    ],
+    "warnings": [
+      "Scanned document: OCR can misread characters; compare original."
+    ],
+    "approval": 409,
+    "actual": {
+      "vendor": "Elm Street Stationery",
+      "invoice_number": "ES-881",
+      "invoice_date": "2026-12-01",
+      "due_date": "2026-12-30",
+      "currency": "GBP",
+      "subtotal": null,
+      "tax": "20.0\u00a2",
+      "total": null,
+      "line_items": []
+    }
+  },
+  {
+    "name": "03-rotated.png",
+    "engine": "Local OCR / rules (not Gemini)",
+    "differences": {
+      "vendor": {
+        "expected": "River Lane Services",
+        "actual": null
+      },
+      "invoice_number": {
+        "expected": "RL-510",
+        "actual": null
+      },
+      "invoice_date": {
+        "expected": "2026-12-01",
+        "actual": null
+      },
+      "due_date": {
+        "expected": "2026-12-30",
+        "actual": null
+      },
+      "currency": {
+        "expected": "GBP",
+        "actual": null
+      },
+      "subtotal": {
+        "expected": "100.00",
+        "actual": null
+      },
+      "tax": {
+        "expected": "20.00",
+        "actual": null
+      },
+      "total": {
+        "expected": "120.00",
+        "actual": null
+      },
+      "line_items": {
+        "expected": [
+          {
+            "description": "Office paper",
+            "quantity": "2",
+            "unit_price": "50.00",
+            "amount": "100.00"
+          }
+        ],
+        "actual": []
+      }
+    },
+    "blockers": [
+      "Required value missing.",
+      "Required value missing.",
+      "Required value missing.",
+      "Required value missing.",
+      "Required value missing.",
+      "Prototype supports GBP only.",
+      "Missing or invalid decimal amount.",
+      "Missing or invalid decimal amount.",
+      "Missing or invalid decimal amount.",
+      "No line items. Add them from the original."
+    ],
+    "warnings": [
+      "Due date not printed or extracted.",
+      "Scanned document: OCR can misread characters; compare original."
+    ],
+    "approval": 409,
+    "actual": {
+      "vendor": null,
+      "invoice_number": null,
+      "invoice_date": null,
+      "due_date": null,
+      "currency": null,
+      "subtotal": null,
+      "tax": null,
+      "total": null,
+      "line_items": []
+    }
+  },
+  {
+    "name": "04-missing-number.pdf",
+    "engine": "Local OCR / rules (not Gemini)",
+    "differences": {},
+    "blockers": [
+      "Required value missing."
+    ],
+    "warnings": [],
+    "approval": 409,
+    "actual": {
+      "vendor": "Hillside Traders",
+      "invoice_number": null,
+      "invoice_date": "2026-12-01",
+      "due_date": "2026-12-30",
+      "currency": "GBP",
+      "subtotal": "100.00",
+      "tax": "20.00",
+      "total": "120.00",
+      "line_items": [
+        {
+          "description": "Office paper",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "05-wrong-total.pdf",
+    "engine": "Local OCR / rules (not Gemini)",
+    "differences": {},
+    "blockers": [
+      "Subtotal + tax does not equal total."
+    ],
+    "warnings": [],
+    "approval": 409,
+    "actual": {
+      "vendor": "Fern Road Supplies",
+      "invoice_number": "FR-901",
+      "invoice_date": "2026-12-01",
+      "due_date": "2026-12-30",
+      "currency": "GBP",
+      "subtotal": "100.00",
+      "tax": "20.00",
+      "total": "125.00",
+      "line_items": [
+        {
+          "description": "Office paper",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "06-exact-copy.pdf",
+    "engine": "Local OCR / rules (not Gemini)",
+    "differences": {},
+    "blockers": [
+      "Exact file duplicate candidate: record #1 (approved)."
+    ],
+    "warnings": [],
+    "approval": 409,
+    "actual": {
+      "vendor": "Northbank Office Supplies",
+      "invoice_number": "NB-1042",
+      "invoice_date": "2026-12-01",
+      "due_date": "2026-12-30",
+      "currency": "GBP",
+      "subtotal": "100.00",
+      "tax": "20.00",
+      "total": "120.00",
+      "line_items": [
+        {
+          "description": "Office paper",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "07-reformatted.pdf",
+    "engine": "Local OCR / rules (not Gemini)",
+    "differences": {},
+    "blockers": [
+      "Invoice number duplicate candidate: record #1 (approved).",
+      "Invoice number duplicate candidate: record #6 (pending)."
+    ],
+    "warnings": [],
+    "approval": 409,
+    "actual": {
+      "vendor": "Northbank Office Supplies",
+      "invoice_number": "NB-1042",
+      "invoice_date": "2026-12-01",
+      "due_date": "2026-12-30",
+      "currency": "GBP",
+      "subtotal": "100.00",
+      "tax": "20.00",
+      "total": "120.00",
+      "line_items": [
+        {
+          "description": "Office paper",
+          "quantity": "2",
+          "unit_price": "50.00",
+          "amount": "100.00"
+        }
+      ]
+    }
+  },
+  {
+    "name": "08-multipage.pdf",
+    "engine": "Local OCR / rules (not Gemini)",
+    "differences": {},
+    "blockers": [],
+    "warnings": [],
+    "approval": 200,
+    "actual": {
+      "vendor": "Maple Works",
+      "invoice_number": "MW-220",
+      "invoice_date": "2026-12-01",
+      "due_date": "2026-12-30",
+      "currency": "GBP",
+      "subtotal": "130.00",
+      "tax": "26.00",
+      "total": "156.00",
+      "line_items": [
+        {
+          "description": "Cable",
+          "quantity": "3",
+          "unit_price": "40.00",
+          "amount": "120.00"
+        },
+        {
+          "description": "Delivery",
+          "quantity": "1",
+          "unit_price": "10.00",
+          "amount": "10.00"
+        }
+      ]
+    }
+  }
+]
